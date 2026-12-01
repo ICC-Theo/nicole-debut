@@ -69,7 +69,7 @@ const Navbar: React.FC = () => {
         return;
       }
       
-      const sections = ['home', 'schedule', 'venue', 'dress-code', 'rsvp', 'gallery'];
+      const sections = ['home', 'schedule', 'eighteens', 'venue', 'dress-code', 'rsvp', 'gallery'];
       const sectionElements = sections.map(id => document.getElementById(id));
       
       let currentSection = 'home';
@@ -147,6 +147,15 @@ const Navbar: React.FC = () => {
               className={activeSection === 'schedule' ? 'active' : ''}
             >
               Schedule
+            </a>
+          </li>
+          <li>
+            <a
+              href="#eighteens"
+              onClick={handleNavClick}
+              className={activeSection === 'eighteens' ? 'active' : ''}
+            >
+              The 18s
             </a>
           </li>
           <li>

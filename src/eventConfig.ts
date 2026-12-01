@@ -34,6 +34,57 @@ export const PROGRAM = [
   { icon: '💃', time: '', title: 'Party & Dancing', description: 'Dance the afternoon into the evening with Nicole' },
 ];
 
+// The 18s, in program order.
+export const EIGHTEENS = [
+  {
+    key: 'roses', icon: '🌹', title: 'Roses',
+    names: [
+      'Arren Manalo', 'Howard Dimaandal', 'Chance Amboy', 'John Daniel Magnayi', 'Sam Ong',
+      'Rafa Mahinay', 'Yuan Norcio', 'Vinz Rayos', 'Gab Dela Luna', 'Kuya Dave Silang',
+      'Ivan Silang', 'Aljun Boongaling', 'Luan Papasin', 'Yuri Macaraig', 'Ken Silang',
+      'Kuya Tyrone Silang', 'Theo Bustamante', 'Daddy Romer Silang',
+    ],
+  },
+  {
+    key: 'candles', icon: '🕯️', title: 'Candles',
+    names: [
+      'Tr. Jonathan Pagsugiran', 'Tr. Jhomar Nizal', 'Tita Roselyn Dimaculangan', 'Tita Heidi Real',
+      'Tita May Dela Luna', 'Tita Lei Adarlo', 'Tita Chila Macaraig', 'Tita Mabell Gega',
+      'Tita Oyep Manalo', 'Tita Inda Dimaandal', 'Tita Ching Sampedro', 'Ate Jeizamae Marzo',
+      'Ate Jamessa Tupaz', 'Tita Glenda Medrano', 'Ninong Ronald De Luna', 'Lola Josie Panopio',
+      'Tita Mitos Silang', 'Mommy Maribel Silang',
+    ],
+  },
+  {
+    key: 'treasures', icon: '🎁', title: 'Treasures',
+    names: [
+      'Jeanne Delmo', 'Alex Monarquia', 'Darlene Vocal', 'Nadia Bustamante', 'Kaith Aquino',
+      'Avic Escalante', 'Johan Quito', 'Vienne Delos Santos', 'Gill Urrea', 'Rhian Gonzales',
+      'Jillian Bulanhagui', 'Mara Estrella', 'Allanis Perez', 'Erian Alejandre', 'Jancara Tupaz',
+      'Agashi Magboo', 'Lhivienne Maliwanag', 'Ate Kyla De Luna',
+    ],
+  },
+  {
+    key: 'bills', icon: '💵', title: 'Bills',
+    names: [
+      'Tita Dianne Gonzales', 'Tita Adel Magnayi', 'Tita Jlo Gonda', 'Lola Mely Maliwanag',
+      'Tita Diane Menor', 'Ate Karissa Papasin', 'Ate Thea Silang', 'Tita Tetet Castillo',
+      'Lola Aida Tupaz', 'Tita Dory Marasigan', 'Ninong Reynald Silang', 'Ninang Linalenn Maliwanag',
+      'Ninang Elizabeth Dela Peña', 'Ninang Mildred Batalao', 'Tita Dona Magnaye', 'Ninang Myra Silang',
+      'Ninang Anabelle Silang', 'Ninang Josie De Luna',
+    ],
+  },
+  {
+    key: 'shots', icon: '🥂', title: 'Shots',
+    names: [
+      'Ryan Ramirez', 'Fire Magno', 'Lex Silvederio', 'Chloe Macatangay', 'Alliyah Umandal',
+      'Eka Abu', 'Mabie Manalo', 'Ate Mara Segura', 'Ate Aeisha Gega', 'Ate Sica Montemayor',
+      'Clent Montemayor', 'Kuya Thei Marzo', 'Ate Princess Looc', 'Ate Aldrienne Alzate',
+      'Ate Mykie Batalao', 'Ate Macy Batalao', 'Ate Yna De Luna', 'Ate Pam De Luna',
+    ],
+  },
+];
+
 // Accepted pastel shades for guests (pink is reserved for the celebrant).
 export const DRESS_CODE_SWATCHES = [
   { color: '#C8B6E2', name: 'Lavender' },

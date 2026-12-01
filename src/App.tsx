@@ -3,6 +3,7 @@ import Header from './components/Header';
 import Navbar from './components/Navbar';
 import Home from './components/Home';
 import Schedule from './components/Schedule';
+import Eighteens from './components/Eighteens';
 import Venue from './components/Venue';
 import DressCode from './components/DressCode';
 import RSVP from './components/RSVP';
@@ -72,6 +73,7 @@ function App() {
       <Header />
       <Home />
       <Schedule />
+      <Eighteens />
       <Venue />
       <DressCode />
       <RSVP />
