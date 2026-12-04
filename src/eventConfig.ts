@@ -50,7 +50,7 @@ export const EIGHTEENS = [
     names: [
       'Tr. Jonathan Pagsugiran', 'Tr. Jhomar Nizal', 'Tita Roselyn Dimaculangan', 'Tita Heidy Real',
       'Tita May Dela Luna', 'Tita Lei Adarlo', 'Tita Chila Macaraig', 'Tita Mabell Gega',
-      'Tita Oyep Manalo', 'Tita Inda Dimaandal', 'Tita Ching Sampedro', 'Ate Jeizamae Marzo',
+      'Tita Oyep Manalo', 'Tita Inda Dimaandal', 'Tita Ching Sampedro', 'Ate Jeiza May Marzo',
       'Ate Jamessa Tupaz', 'Tita Glenda Medrano', 'Ninong Ronald De Luna', 'Lola Josie Panopio',
       'Tita Mitos Antonio', 'Mommy Maribel Silang',
     ],
