@@ -48,17 +48,17 @@ export const EIGHTEENS = [
   {
     key: 'candles', icon: '🕯️', title: 'Candles',
     names: [
-      'Tr. Jonathan Pagsugiran', 'Tr. Jhomar Nizal', 'Tita Roselyn Dimaculangan', 'Tita Heidi Real',
+      'Tr. Jonathan Pagsugiran', 'Tr. Jhomar Nizal', 'Tita Roselyn Dimaculangan', 'Tita Heidy Real',
       'Tita May Dela Luna', 'Tita Lei Adarlo', 'Tita Chila Macaraig', 'Tita Mabell Gega',
       'Tita Oyep Manalo', 'Tita Inda Dimaandal', 'Tita Ching Sampedro', 'Ate Jeizamae Marzo',
       'Ate Jamessa Tupaz', 'Tita Glenda Medrano', 'Ninong Ronald De Luna', 'Lola Josie Panopio',
-      'Tita Mitos Silang', 'Mommy Maribel Silang',
+      'Tita Mitos Antonio', 'Mommy Maribel Silang',
     ],
   },
   {
     key: 'treasures', icon: '🎁', title: 'Treasures',
     names: [
-      'Jeanne Delmo', 'Alex Monarquia', 'Darlene Vocal', 'Nadia Bustamante', 'Kaith Aquino',
+      'Jeanne Delmo', 'Alex Monarquia', 'Darlene Vocal', 'Nadia Bustamante', 'Hailey Castillo',
       'Avic Escalante', 'Johan Quito', 'Vienne Delos Santos', 'Gill Urrea', 'Rhian Gonzales',
       'Jillian Bulanhagui', 'Mara Estrella', 'Allanis Perez', 'Erian Alejandre', 'Jancara Tupaz',
       'Agashi Magboo', 'Lhivienne Maliwanag', 'Ate Kyla De Luna',
@@ -70,7 +70,7 @@ export const EIGHTEENS = [
       'Tita Dianne Gonzales', 'Tita Adel Magnayi', 'Tita Jlo Gonda', 'Lola Mely Maliwanag',
       'Tita Diane Menor', 'Ate Karissa Papasin', 'Ate Thea Silang', 'Tita Tetet Castillo',
       'Lola Aida Tupaz', 'Tita Dory Marasigan', 'Ninong Reynald Silang', 'Ninang Linalenn Maliwanag',
-      'Ninang Elizabeth Dela Peña', 'Ninang Mildred Batalao', 'Tita Dona Magnaye', 'Ninang Myra Silang',
+      'Ninang Elizabeth Dela Peña', 'Ninang Mildred Batalao', 'Tita Dona Magnaye', 'Ninang Myra Andal',
       'Ninang Anabelle Silang', 'Ninang Josie De Luna',
     ],
   },
@@ -78,7 +78,7 @@ export const EIGHTEENS = [
     key: 'shots', icon: '🥂', title: 'Shots',
     names: [
       'Ryan Ramirez', 'Fire Magno', 'Lex Silvederio', 'Chloe Macatangay', 'Alliyah Umandal',
-      'Eka Abu', 'Mabie Manalo', 'Ate Mara Segura', 'Ate Aeisha Gega', 'Ate Sica Montemayor',
+      'Eka Abu', 'Mabie Manalo', 'Ate Mara Segura', 'Ate Aeisha Gega', 'Kristine Mae Magpile',
       'Clent Montemayor', 'Kuya Thei Marzo', 'Ate Princess Looc', 'Ate Aldrienne Alzate',
       'Ate Mykie Batalao', 'Ate Macy Batalao', 'Ate Yna De Luna', 'Ate Pam De Luna',
     ],
