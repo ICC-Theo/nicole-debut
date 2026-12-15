@@ -79,7 +79,7 @@ export const EIGHTEENS = [
     names: [
       'Ryan Ramirez', 'Fire Magno', 'Lex Silvederio', 'Chloe Macatangay', 'Alliyah Umandal',
       'Eka Abu', 'Mabie Manalo', 'Ate Mara Segura', 'Ate Aeisha Gega', 'Kristine Mae Magpile',
-      'Clent Montemayor', 'Kuya Thei Marzo', 'Ate Princess Looc', 'Ate Aldrienne Alzate',
+      'Allan Joevel Boongaling', 'Kuya Thei Marzo', 'Ate Princess Looc', 'Ate Aldrienne Alzate',
       'Ate Mykie Batalao', 'Ate Macy Batalao', 'Ate Yna De Luna', 'Ate Pam De Luna',
     ],
   },
